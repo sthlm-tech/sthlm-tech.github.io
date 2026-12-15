@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://sthlm-tech.github.io/</loc>
+    <loc>https://sthlmtech.se/</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://sthlm-tech.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sthlm-tech.github.io/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://sthlm-tech.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://sthlmtech.se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sthlmtech.se/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sthlmtech.se/"/>
   </url>
   <url>
-    <loc>https://sthlm-tech.github.io/en/</loc>
+    <loc>https://sthlmtech.se/en/</loc>
     <lastmod>2026-12-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://sthlm-tech.github.io/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sthlm-tech.github.io/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://sthlm-tech.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://sthlmtech.se/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sthlmtech.se/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sthlmtech.se/"/>
   </url>
 </urlset>
