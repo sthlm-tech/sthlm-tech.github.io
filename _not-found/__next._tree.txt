@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/395jaqzp-74nx.css","style"]
+:HL["/_next/static/chunks/383p0xz33i65i.css","style"]
 :HL["/assets/1-1600w.webp","image",{"imageSrcSet":"/assets/1-960w.webp 960w, /assets/1-1600w.webp 1600w","imageSizes":"(max-aspect-ratio: 3/2) 150vh, 100vw"}]
 :HL["/assets/sthlmtech-logo.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"fjUB_cOBD6l91lyuA3fl7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"N8mO16nOyiF2DLNOX6P-7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
