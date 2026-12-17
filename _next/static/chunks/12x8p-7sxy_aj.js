@@ -30,7 +30,7 @@
     // The first six visible posts, in the order editors set in Studio.
     "posts": posts[hidden != true][0...6]{_key, url, isVideo, "image": image${T}}
   },
-  "people": *[_type == "person"] | order(order asc, name asc){
+  "people": *[_type == "person"] | order(orderRank asc, name asc){
     _id,
     _type,
     name,
