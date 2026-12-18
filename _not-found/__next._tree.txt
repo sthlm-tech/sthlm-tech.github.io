@@ -2,4 +2,4 @@
 :HL["/assets/sthlmtech-logo.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"d27T__laWBxGdMUbFZkSn","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"oPR0KbCel5QVboSFdOy9J","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
