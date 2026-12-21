@@ -1,4 +1,5 @@
+:HL["/_next/static/chunks/3fgrl2iz5lvlw.css","style"]
 :HL["/assets/epilogue.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"(sv)","h":64,"c":"$Q2"}]]
-0:{"b":"oPR0KbCel5QVboSFdOy9J","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+1:[["children",{"s":"(sv)","h":96,"c":"$Q2"}]]
+0:{"b":"PQTY3hn1x7-YxLQtZRzD6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
