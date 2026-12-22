@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/28g3hvahqreot.css","style"]
+:HL["/_next/static/chunks/2aqta2j6d_1y8.css","style"]
 :HL["/assets/epilogue.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"en","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":96,"c":"$Q2"}]]
-0:{"b":"3opcoko9K01mfjxaTjRas","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HUTXuUhl9xE4bVSZXlb2o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
